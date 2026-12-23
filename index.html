@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>我的账户 - 收到一份神秘礼物</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", Arial, sans-serif;
+      background: #141010;
+      color: #f5f2f2;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      overflow-x: hidden;
+    }
+    .app {
+      width: 100%;
+      max-width: 430px;
+      min-height: 100vh;
+      padding: 20px 18px 36px;
+      display: flex;
+      flex-direction: column;
+      position: relative;
+      background: radial-gradient(circle at 50% 18%, #2e1818 0%, #141010 62%);
+    }
+
+    /* 顶部导航 */
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      padding: 8px 0 20px;
+      font-size: 18px;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+    }
+    .topbar .bell {
+      position: absolute;
+      right: 4px;
+      font-size: 20px;
+      opacity: 0.85;
+      cursor: pointer;
+    }
+
+    /* 礼物通知横幅 */
+    .gift-banner {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 196, 130, 0.25);
+      border-radius: 16px;
+      padding: 14px 16px;
+      margin-bottom: 28px;
+      cursor: pointer;
+      position: relative;
+      transition: transform 0.15s ease, background 0.2s ease;
+    }
+    .gift-banner:active { transform: scale(0.98); background: rgba(255, 255, 255, 0.08); }
+    .gift-banner.hidden { display: none; }
+    .red-dot
